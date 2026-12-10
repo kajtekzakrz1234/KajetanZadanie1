@@ -1,13 +1,103 @@
-<!DOCTYPE html> 
-<html lang="pl-PL"> 
-<html> 
-     <head> 
-             <meta charset="utf-8"> 
-             <title>Formularz_Zakrzewski</title> 
-     </head> 
-    <body> 
-    <A HREF="Formularz_Zakrzewski.html"> <IMG SRC="Formularz_Zakrzewski.html">tutaj jest link do Formularza</A>
-    <A HREF="https://kajtekzakrz1234.github.io/KajetanZadanie1/"> Wróć </A>
-    </body> 
+<!DOCTYPE html>
+<html lang="pl-PL">
+<head>
+<meta charset="utf-8">
+<title>Formularz</title>
+</head>
+<body bgcolor="#F7F5EE">
 
-  </html> 
+<!-- Formularz wg projektu z kartki oraz wytycznych z instrukcji -->
+<form enctype="text/plain" action="mailto:mkryniew@ids.gda.pl?subject=Zakrzewski" method="Post">
+
+<center><h1>Formularz</h1></center>
+
+<table cellpadding="10" cellspacing="0" align="center" width="900">
+<tr>
+<td width="450" valign="top">
+
+<b>1. Podaj imię i nazwisko:</b><br>
+<input type="text" name="pyt1_imie_nazwisko" size="30"><br><br>
+
+<b>2. Wpisz swój mail:</b><br>
+<input type="text" name="pyt2_mail" size="30"><br><br>
+
+<b>3. Ile masz lat?</b><br>
+<input type="checkbox" name="pyt3_wiek" value="od 0 do 7"> od 0 do 7<br>
+<input type="checkbox" name="pyt3_wiek" value="od 7 do 15"> od 7 do 15<br>
+<input type="checkbox" name="pyt3_wiek" value="od 15 do 25"> od 15 do 25<br>
+<input type="checkbox" name="pyt3_wiek" value="25+"> 25+<br><br>
+
+<b>4. Wybierz swoją ulubioną grę:</b><br>
+<select name="pyt4_ulubiona_gra">
+<option value="Battlefield" selected>Battlefield</option>
+<option value="Minecraft">Minecraft</option>
+<option value="Counter-Strike">Counter-Strike</option>
+<option value="GTA">GTA</option>
+</select><br>
+inna: <input type="text" name="pyt4_inna" size="20"><br><br>
+
+<b>5. Czy posiadasz zwierzątko?</b><br>
+<input type="checkbox" name="pyt5_zwierze" value="Tak"> Tak<br>
+<input type="checkbox" name="pyt5_zwierze" value="chciałbym/chciałabym"> chciałbym/chciałabym<br>
+<input type="checkbox" name="pyt5_zwierze" value="Nie"> Nie<br><br>
+
+<b>6. Z jakich aplikacji korzystasz najczęściej?</b><br>
+<input type="radio" name="pyt6_aplikacje" value="komunikatory np. whatsapp."> komunikatory np. whatsapp.<br>
+<input type="radio" name="pyt6_aplikacje" value="Rozrywka np. minecraft."> Rozrywka np. minecraft.<br>
+<input type="radio" name="pyt6_aplikacje" value="filmy i seriale np. netflix"> filmy i seriale np. netflix<br>
+<input type="radio" name="pyt6_aplikacje" value="zdrowotne np. krokometr."> zdrowotne np. krokometr.<br>
+
+</td>
+<td width="450" valign="top">
+
+<b>7. Czy chciałabyś mieć dzieci?</b><br>
+<input type="checkbox" name="pyt7_dzieci" value="Tak"> Tak<br>
+<input type="checkbox" name="pyt7_dzieci" value="Nie wiem"> Nie wiem<br>
+<input type="checkbox" name="pyt7_dzieci" value="Nie"> Nie<br>
+<input type="checkbox" name="pyt7_dzieci" value="Nie lubię dzieci"> Nie lubię dzieci<br><br>
+
+<b>8. Twój ulubiony napój?</b><br>
+<input type="radio" name="pyt8_napoj" value="coca cola"> coca cola<br>
+<input type="radio" name="pyt8_napoj" value="pepsi"> pepsi<br>
+<input type="radio" name="pyt8_napoj" value="sprite"> sprite<br>
+<input type="radio" name="pyt8_napoj" value="fanta"> fanta<br>
+<input type="radio" name="pyt8_napoj" value="Inne:"> Inne:<br><br>
+
+<b>9. Ulubiona potrawa?</b><br>
+<select name="pyt9_ulubiona_potrawa">
+<option value="Lipton" selected>Lipton</option>
+<option value="Burger">Burger</option>
+<option value="pizza">pizza</option>
+<option value="Spaghetti">Spaghetti</option>
+</select><br>
+<input type="text" name="pyt9_pole" size="10"><br>
+<input type="checkbox" name="pyt9_potrawa" value="Burger"> Burger<br>
+<input type="checkbox" name="pyt9_potrawa" value="pizza"> pizza<br>
+<input type="checkbox" name="pyt9_potrawa" value="Spaghetti"> Spaghetti<br>
+<input type="checkbox" name="pyt9_potrawa" value="kurczak"> kurczak<br><br>
+
+<b>Jako oceniasz ankietę?</b><br>
+<input type="radio" name="ocena_ankiety" value="Bardzo dobra!"> Bardzo dobra!<br>
+<input type="radio" name="ocena_ankiety" value="Dobra"> Dobra<br>
+<input type="radio" name="ocena_ankiety" value="Poprawna"> Poprawna<br>
+<input type="radio" name="ocena_ankiety" value="Osłaba"> Osłaba<br>
+<input type="radio" name="ocena_ankiety" value="Okropna!"> Okropna!<br>
+
+</td>
+</tr>
+<tr>
+<td colspan="2">
+<table width="100%">
+<tr>
+<td align="left"><input type="reset" value="Reset!"></td>
+<td align="right"><input type="submit" value="Wyślij!"></td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+
+</form>
+
+</body>
+</html>
